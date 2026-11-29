@@ -1,0 +1,10 @@
+Third-party software used by YgoLadderList
+==========================================
+
+SheetJS Community Edition 0.18.5 (assets/xlsx.full.min.js)
+  Copyright (C) 2013-present SheetJS LLC - https://sheetjs.com
+  License: Apache License 2.0 (see assets/licenses/SheetJS-Apache-2.0.txt)
+
+Inter (assets/fonts/)
+  Copyright (c) 2016 The Inter Project Authors - https://github.com/rsms/inter
+  License: SIL Open Font License 1.1 (see assets/licenses/Inter-OFL.txt)
