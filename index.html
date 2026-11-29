@@ -700,6 +700,7 @@ table.cross thead th[data-col-j],table.cross tbody th[data-row-i]{cursor:pointer
     <p class="help"><b>GitHub-Sync:</b> Die Seite fragt beim Laden (und wenn der Tab wieder in den Vordergrund kommt, höchstens einmal pro Minute) den aktuellen Stand von <code>data.json</code> bei <code>api.github.com</code> ab, damit auf allen Geräten dieselben Ergebnisse stehen. <b>Geschrieben</b> wird nur, wenn du angemeldet bist und auf <em>Speichern</em> klickst bzw. das Auto-Speichern aktiv ist. Bei jeder dieser Anfragen überträgt dein Browser deine IP an GitHub; es werden keine personenbezogenen Daten von dir gesendet. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Vertrag/Funktionserbringung) bzw. lit. f (berechtigtes Interesse an Datenpersistenz).</p>
     <p class="help"><b>Speicherdauer / Löschen:</b> Lokale Daten kannst du jederzeit über die Browser-Einstellungen oder den <em>Lokal verwerfen</em>-Button löschen. Der Token wird per <em>Abmelden</em>-Button entfernt.</p>
     <p class="help"><b>Verantwortlich:</b> <span id="contact-area"><button class="btn ghost" id="reveal-contact" type="button" style="padding:4px 10px;font-size:11px">Kontakt anzeigen</button></span><noscript> Bitte über das GitHub-Profil des Repos kontaktieren.</noscript></p>
+    <p class="help">Ausführliche Informationen, inklusive Rechtsgrundlagen und deiner Rechte nach der DSGVO, findest du in der <a href="https://yoyold.github.io/yoyoldhp/datenschutz.html" target="_blank" rel="noopener" style="color:var(--gold-2)">vollständigen Datenschutzerklärung</a>.</p>
   </div>
   <div class="dlg-actions">
     <button class="btn ghost" onclick="document.getElementById('privacy-dialog').close()">Schließen</button>
@@ -2645,8 +2646,8 @@ document.addEventListener('keydown', e=>{
   btn.addEventListener('click',()=>{
     const C=String.fromCharCode;
     const a=[76,117,107,97,115], b=[68,111,110,121];
-    const u=[108,117,107,97,115,46,100,111,110,121];
-    const d=[119,101,98,46,100,101];
+    const u=[65,116,104,101,110,97,65,115,117,108,107];
+    const d=[103,109,97,105,108,46,99,111,109];
     const at=C(64), m=C(109,97,105,108,116,111,58);
     const name=C.apply(null,a)+' '+C.apply(null,b);
     const addr=C.apply(null,u)+at+C.apply(null,d);
